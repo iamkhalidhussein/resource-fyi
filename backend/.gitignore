@@ -1,0 +1,7 @@
+.env
+node_modules
+firebase-adminsdk-credentials.json
+"firebase-sdk/*.json" 
+"firebase-adminsdk-credentials.json" 
+"*.json"
+".json"
